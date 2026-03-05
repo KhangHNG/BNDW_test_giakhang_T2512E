@@ -1,0 +1,62 @@
+*{
+    box-sizing: border-box;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: lightgrey;
+}
+.logo {
+    margin-top: 2px
+}
+.menu {
+    display: flex;
+    padding-top: 15px;
+}
+.menu div {
+    margin: 0 10px;
+}
+
+.navbar {
+    width: 25%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    float: left;
+    margin-top: 40px;
+}
+
+.navbar div{
+    margin-bottom: 100px
+}
+.genre {
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    width: 75%;
+    float: left;
+}
+
+.the-post{
+    width: 100%;
+}
+.content:after{
+    content: "";
+    display: table;
+    clear: both;
+}
+.movies>div {
+    width: 22%;
+    height: auto;
+    margin: 10px;
+    float: left;
+    border: 1px solid lightgrey;
+    padding: 10px;
+}
+.movies img{
+    width: 100%;
+    height: auto;
+    justify-content: center;
+}
